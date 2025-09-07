@@ -1,0 +1,53 @@
+body {
+    background-color: slategrey;
+    color: whitesmoke;
+}
+
+section {
+    text-align: center;
+}
+
+.cell {
+    font-family: cursive;
+    font-size: 1.8em;
+    border: 2px solid whitesmoke;
+    width: 100%;
+    height: 5em;
+    cursor: pointer;
+    vertical-align: middle;
+    line-height: 5em;
+}
+
+.cell:hover {
+    background-color: whitesmoke;
+    color: darkgray;
+}
+
+.tic-tac-toe {
+    font-size: 2em;
+    font-family: monospace;
+    text-decoration: underline;
+}
+
+.game-area {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    margin-left: 15%;
+    margin-right: 15%;
+    width: 70%;
+}
+
+.game-restart {
+    padding: .6em;
+    border-radius: 12px;
+    border: none;
+    background-color: whitesmoke;
+    color: slategrey;
+    font-family: monospace;
+} 
+
+.game-restart:hover {
+    cursor: pointer;
+    outline: 2px solid darkgrey;
+}
